@@ -18,7 +18,7 @@
     "path": "assets/personality-playroom-hero.png",
     "origin": "original generated asset",
     "generator": "OpenAI gpt-image-2-medium",
-    "source_cache": "C:/Users/jaehy/AppData/Local/hermes/cache/images/openai_codex_gpt-image-2-medium_20260819_113504_d7068452.png",
+    "source_cache": "assets/illustrations",
     "do": "four distinct non-human paper-cut mascots, fun psychology quiz theme, no text or logos",
     "dont": "reference character art, copied brand, typography, UI, watermark"
   },

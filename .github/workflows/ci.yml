@@ -1,0 +1,11 @@
+name: Static Integrity
+on:
+  push:
+    branches: [main]
+  pull_request:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -c "import json, pathlib; json.loads(pathlib.Path('manifest.json').read_text()); assert pathlib.Path('index.html').is_file()"
